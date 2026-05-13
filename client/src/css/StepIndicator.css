@@ -1,0 +1,22 @@
+.circle-step {
+  width: 40px;
+  height: 40px;
+  font-weight: bold;
+  margin: 0 auto;
+}
+
+.step-line {
+  width: 40px;
+  height: 3px;
+  margin-bottom: 30px;
+  background-color: #dee2e6;
+}
+
+.swal-cancel-button {
+  background-color: red !important;
+  color: white !important;
+}
+.swal-confirm-button {
+  background-color: #1976d2 !important; /* Màu xanh kiểu MUI */
+  color: white !important;
+}
